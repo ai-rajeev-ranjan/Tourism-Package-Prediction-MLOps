@@ -1,0 +1,27 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local MLflow tracking data
+mlruns/
+
+# Generated training and testing datasets
+artifacts/
+!artifacts/.gitkeep
+
+# Temporary files
+*.log
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
